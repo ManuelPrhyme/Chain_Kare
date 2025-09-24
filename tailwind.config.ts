@@ -48,8 +48,8 @@ export default {
           foreground: "hsl(var(--card-foreground))",
         },
         medical: {
-          blue: "hsl(var(--medical-blue))",
-          teal: "hsl(var(--medical-teal))",
+          purple: "hsl(var(--medical-purple))",
+          pink: "hsl(var(--medical-pink))",
           light: "hsl(var(--medical-light))",
           gray: "hsl(var(--medical-gray))",
         },

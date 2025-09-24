@@ -19,7 +19,7 @@ const Features = () => {
       icon: Shield,
       title: "Blockchain Security",
       description: "Secure, immutable student health records stored on blockchain ensure data integrity while maintaining privacy compliance.",
-      color: "text-medical-teal"
+      color: "text-medical-pink"
     },
     {
       icon: BarChart3,
@@ -37,7 +37,7 @@ const Features = () => {
       icon: Zap,
       title: "Cost Optimization",
       description: "Intelligent budget allocation and vendor management to minimize waste, reduce costs, and maximize medicinal effectiveness.",
-      color: "text-medical-teal"
+      color: "text-medical-pink"
     }
   ];
 

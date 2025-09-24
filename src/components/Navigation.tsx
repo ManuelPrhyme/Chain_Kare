@@ -10,7 +10,7 @@ const Navigation = () => {
         <div className="flex items-center justify-between h-16">
           <div className="flex items-center space-x-2">
             <div className="w-8 h-8 bg-gradient-to-br from-primary to-accent rounded-lg"></div>
-            <span className="text-2xl font-bold text-primary">MedChain</span>
+            <span className="text-2xl font-bold text-primary">Chainkare</span>
           </div>
           
           <div className="hidden md:flex items-center space-x-8">

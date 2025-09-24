@@ -6,7 +6,7 @@ const Footer = () => {
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center space-x-2 mb-4">
               <div className="w-8 h-8 bg-gradient-to-br from-primary to-accent rounded-lg"></div>
-              <span className="text-2xl font-bold text-primary">MedChain</span>
+              <span className="text-2xl font-bold text-primary">Chainkare</span>
             </div>
             <p className="text-muted-foreground mb-4 max-w-md">
               Revolutionizing school health management through AI-powered analytics and blockchain technology. 
@@ -37,7 +37,7 @@ const Footer = () => {
         
         <div className="border-t border-border pt-8 mt-8 text-center">
           <p className="text-sm text-muted-foreground">
-            © 2024 MedChain School Health AI. All rights reserved.
+            © 2024 Chainkare School Health AI. All rights reserved.
           </p>
         </div>
       </div>

@@ -16,7 +16,7 @@ const Hero = () => {
         <div className="max-w-4xl mx-auto text-center space-y-8">
           <div className="space-y-4">
             <h1 className="text-5xl md:text-7xl font-bold tracking-tight">
-              <span className="text-primary">MedChain</span>
+              <span className="text-primary">Chainkare</span>
               <br />
               <span className="text-foreground">School Health AI</span>
             </h1>
