@@ -9,35 +9,80 @@ const Footer = () => {
               <span className="text-2xl font-bold text-primary">Chainkare</span>
             </div>
             <p className="text-muted-foreground mb-4 max-w-md">
-              Revolutionizing school health management through AI-powered analytics and blockchain technology. 
-              Proactive care for healthier school communities.
+              Revolutionizing school health management through AI-powered
+              analytics and blockchain technology. Proactive care for healthier
+              school communities.
             </p>
           </div>
-          
+
           <div>
             <h4 className="font-semibold text-foreground mb-4">Product</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
-              <li><a href="#features" className="hover:text-primary transition-colors">Features</a></li>
-              <li><a href="#forecasting" className="hover:text-primary transition-colors">Forecasting</a></li>
-              <li><a href="#logistics" className="hover:text-primary transition-colors">Logistics</a></li>
-              <li><a href="#" className="hover:text-primary transition-colors">Pricing</a></li>
+              <li>
+                <a
+                  href="#features"
+                  className="hover:text-primary transition-colors"
+                >
+                  Features
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#forecasting"
+                  className="hover:text-primary transition-colors"
+                >
+                  Forecasting
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#logistics"
+                  className="hover:text-primary transition-colors"
+                >
+                  Logistics
+                </a>
+              </li>
+              <li>
+                <a href="#" className="hover:text-primary transition-colors">
+                  Pricing
+                </a>
+              </li>
             </ul>
           </div>
-          
+
           <div>
             <h4 className="font-semibold text-foreground mb-4">Company</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
-              <li><a href="#about" className="hover:text-primary transition-colors">About</a></li>
-              <li><a href="#" className="hover:text-primary transition-colors">Contact</a></li>
-              <li><a href="#" className="hover:text-primary transition-colors">Privacy</a></li>
-              <li><a href="#" className="hover:text-primary transition-colors">Terms</a></li>
+              <li>
+                <a
+                  href="#about"
+                  className="hover:text-primary transition-colors"
+                >
+                  About
+                </a>
+              </li>
+              <li>
+                <a href="#" className="hover:text-primary transition-colors">
+                  Contact
+                </a>
+              </li>
+              <li>
+                <a href="#" className="hover:text-primary transition-colors">
+                  Privacy
+                </a>
+              </li>
+              <li>
+                <a href="#" className="hover:text-primary transition-colors">
+                  Terms
+                </a>
+              </li>
             </ul>
           </div>
         </div>
-        
+
         <div className="border-t border-border pt-8 mt-8 text-center">
           <p className="text-sm text-muted-foreground">
-            © 2024 Chainkare School Health AI. All rights reserved.
+            © 2025 Chainkare School Health AI. All rights reserved.
           </p>
         </div>
       </div>
